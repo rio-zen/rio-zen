@@ -9,7 +9,7 @@
 </td>
 <td width="65%" valign="middle">
 hiii!!!11 you can just call me rio :3
-im 15, turning 16 this november!
+im 16 !
 im afk most of the day , only active in the evenings and
 always happy to meet new people, so feel free to interact with me ^_-
 </td>
