@@ -47,7 +47,7 @@ and a bunch of other stuff!!
 <h2 align="center"><i>dni.</i></h2>
 <div align="center">
 basic ,
-people over 19 ,
+people over 21 ,
 people who hate on k-pop
 
 </div>
